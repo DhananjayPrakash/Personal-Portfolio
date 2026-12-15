@@ -1,0 +1,11 @@
+# Static site: plain HTML/JS/images served straight from the repository root.
+# There is no framework, package manager or build step.
+[build]
+  publish = "."
+  command = ""
+
+# The page lives in myweb.html (there is no index.html), so serve it at the root URL.
+[[redirects]]
+  from = "/"
+  to = "/myweb.html"
+  status = 200
